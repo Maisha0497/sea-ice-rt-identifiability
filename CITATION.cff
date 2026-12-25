@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it using this metadata."
+title: "Sea-ice radiative-transfer identifiability with L/S-band SAR"
+type: software
+version: 1.1.0
+license: MIT
+authors:
+  - family-names: Mahboob
+    given-names: Maisha
+repository-code: "https://github.com/Maisha0497/sea-ice-rt-identifiability"
+keywords:
+  - sea ice
+  - radiative transfer
+  - SMRT
+  - synthetic aperture radar
+  - UAVSAR
+  - NISAR
+references:
+  - type: article
+    title: "Discrimination of Arctic Sea Ice Types From L- and S-Band Fully Polarimetric UAVSAR: A NISAR Baseline Study"
+    authors:
+      - family-names: Mahboob
+        given-names: Maisha
+      - family-names: Mahmud
+        given-names: M.
+      - family-names: Nandan
+        given-names: V.
+      - family-names: Howell
+        given-names: S. E. L.
+      - family-names: Brady
+        given-names: M.
+      - family-names: Cabaj
+        given-names: A.
+      - family-names: Dewan
+        given-names: A.
+    journal: "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing"
+    year: 2027
+    volume: 20
+    start: 1862
+    end: 1879
+    doi: "10.1109/JSTARS.2026.3754265"
+  - type: thesis
+    title: "Dual-Frequency Polarimetric SAR Analysis and Physics-Constrained Neural Networks for Arctic Sea Ice Classification: A NISAR Baseline Study"
+    authors:
+      - family-names: Mahboob
+        given-names: Maisha
+    institution:
+      name: "McGill University"
+    year: 2026
+    doi: "10.82308/56655"

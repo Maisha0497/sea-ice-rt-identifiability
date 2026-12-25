@@ -1,0 +1,33 @@
+{
+  "title": "Sea-ice radiative-transfer identifiability with L/S-band SAR",
+  "upload_type": "software",
+  "version": "1.1.0",
+  "description": "Preliminary SMRT study of forward-model adequacy and parameter identifiability for L- and S-band SAR of sea ice. Pilot study: it does not claim a validated physical retrieval. Raw UAVSAR data, processed rasters and ROI shapefiles are not included.",
+  "creators": [
+    {
+      "name": "Mahboob, Maisha"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "sea ice",
+    "radiative transfer",
+    "SMRT",
+    "SAR",
+    "UAVSAR",
+    "NISAR"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1109/JSTARS.2026.3754265",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.82308/56655",
+      "relation": "references",
+      "resource_type": "publication-thesis"
+    }
+  ]
+}
