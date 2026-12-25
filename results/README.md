@@ -36,4 +36,4 @@ The real-data workflow evolved during the audit. The 06/06b summaries predate th
 
 ## Pixel counts
 
-Pixel counts here (e.g. `n_observation_pixels`) are on the Level-2 grid within ROI envelopes and are not comparable to sample counts in the associated manuscript.
+Pixel counts here (e.g. `n_observation_pixels`) are on the Level-2 grid within ROI envelopes and are not comparable to sample counts in the associated paper.

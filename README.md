@@ -1,6 +1,7 @@
 # Sea-ice radiative-transfer identifiability with L/S-band SAR
 
 [![Related IEEE JSTARS paper](https://img.shields.io/badge/Related%20paper-IEEE%20JSTARS-00629B)](https://doi.org/10.1109/JSTARS.2026.3754265)
+[![MSc thesis](https://img.shields.io/badge/MSc%20thesis-McGill%20University-ED1B2F)](https://doi.org/10.82308/56655)
 
 **Preliminary SMRT study of forward-model adequacy, parameter identifiability, and the feasibility of a later physics-constrained inverse model for sea ice.**
 
@@ -13,6 +14,7 @@ derived from the dataset analyzed in my MSc thesis at McGill University:
 
 > *Dual-Frequency Polarimetric SAR Analysis and Physics-Constrained Neural Networks
 > for Arctic Sea Ice Classification: A NISAR Baseline Study.*
+> MSc thesis, McGill University, 2026. DOI: [10.82308/56655](https://doi.org/10.82308/56655).
 
 The underlying dual-frequency polarimetric analysis forms the first part of my
 MSc thesis research and has been published as a first-author paper in IEEE JSTARS:
@@ -21,7 +23,7 @@ MSc thesis research and has been published as a first-author paper in IEEE JSTAR
 > and Dewan, A. “Discrimination of Arctic Sea Ice Types From L- and S-Band
 > Fully Polarimetric UAVSAR: A NISAR Baseline Study.”
 > *IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing*.
-> **Published online (Early Access), November 2026.**  
+> vol. 20, pp. 1862–1879, 2027.  
 > DOI: [10.1109/JSTARS.2026.3754265](https://doi.org/10.1109/JSTARS.2026.3754265).
 
 The radiative-transfer, forward-model adequacy, identifiability, and constrained-inversion experiments documented in this repository are subsequent exploratory analyses building on those observations.
@@ -444,11 +446,12 @@ Suggested reading order:
 The real-data experiments use **derived L- and S-band SAR observations originating
 from the UAVSAR dataset analyzed in my MSc thesis at McGill University**,
 *Dual-Frequency Polarimetric SAR Analysis and Physics-Constrained Neural Networks
-for Arctic Sea Ice Classification: A NISAR Baseline Study*.
+for Arctic Sea Ice Classification: A NISAR Baseline Study*
+([doi:10.82308/56655](https://doi.org/10.82308/56655)).
 
 The underlying dual-frequency polarimetric analysis is described in the
-associated first-author paper published online in November 2026 as an Early Access
-article in *IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing*:
+associated first-author paper in *IEEE Journal of Selected Topics in Applied Earth
+Observations and Remote Sensing*, vol. 20, pp. 1862–1879, 2027:
 [*Discrimination of Arctic Sea Ice Types From L- and S-Band Fully Polarimetric
 UAVSAR: A NISAR Baseline Study*](https://doi.org/10.1109/JSTARS.2026.3754265).
 
@@ -519,10 +522,15 @@ The defensible conclusion is narrower:
 
 ### Related MSc research
 
-Mahboob, M., Mahmud, M., Nandan, V., Howell, S.E.L., Brady, M., Cabaj, A., & Dewan, A. (2026).  
+Mahboob, M., Mahmud, M., Nandan, V., Howell, S.E.L., Brady, M., Cabaj, A., & Dewan, A. (2027).  
 *Discrimination of Arctic Sea Ice Types From L- and S-Band Fully Polarimetric UAVSAR: A NISAR Baseline Study.*  
-**IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing** (Early Access).  
+**IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 20**, 1862–1879.  
 https://doi.org/10.1109/JSTARS.2026.3754265
+
+Mahboob, M. (2026).  
+*Dual-Frequency Polarimetric SAR Analysis and Physics-Constrained Neural Networks for Arctic Sea Ice Classification: A NISAR Baseline Study.*  
+MSc thesis, McGill University.  
+https://doi.org/10.82308/56655
 
 ### Radiative-transfer model
 
